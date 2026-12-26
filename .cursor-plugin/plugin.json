@@ -1,0 +1,21 @@
+{
+  "name": "grok-god-mode",
+  "displayName": "GROK GOD MODE",
+  "version": "1.0.0",
+  "description": "Méthode de travail pour transformer une demande en résultat vérifiable : sept phases, budget 0 €, statuts honnêtes, aucun secret publié.",
+  "author": {
+    "name": "vitreocleaning-pixel"
+  },
+  "repository": "https://github.com/vitreocleaning-pixel/grok-god-mode-plugin",
+  "license": "MIT",
+  "keywords": [
+    "grok-god-mode",
+    "methode",
+    "budget-zero",
+    "verification",
+    "francais"
+  ],
+  "category": "productivity",
+  "skills": "./skills/",
+  "rules": "./rules/"
+}

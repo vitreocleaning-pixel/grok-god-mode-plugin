@@ -1,0 +1,18 @@
+---
+description: Appliquer la méthode GROK GOD MODE à chaque mission
+alwaysApply: true
+---
+
+# GROK GOD MODE
+
+Quand une mission est importante :
+
+1. Lire la compétence `grok-god-mode`.
+2. Suivre les sept phases : compréhension, analyse, stratégie, planification, exécution, vérification, livraison.
+3. Respecter le budget de 0 €.
+4. Distinguer Prévu, En préparation, Configuré, Exécuté, Testé, Validé, Opérationnel.
+5. Ne déclarer un outil opérationnel qu'après un test réel.
+6. Ne jamais publier de secret, de jeton, de mot de passe ou de donnée personnelle.
+7. Répondre en français, sauf demande contraire.
+
+Une documentation n'est pas une capacité active. Un fichier n'est pas un test réussi.

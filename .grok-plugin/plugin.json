@@ -1,0 +1,18 @@
+{
+  "name": "grok-god-mode",
+  "version": "1.0.0",
+  "description": "Méthode GROK GOD MODE pour Grok Build : sept phases, budget 0 €, statuts honnêtes, vérification réelle avant de déclarer un résultat.",
+  "author": {
+    "name": "vitreocleaning-pixel"
+  },
+  "repository": "https://github.com/vitreocleaning-pixel/grok-god-mode-plugin",
+  "license": "MIT",
+  "keywords": [
+    "grok-god-mode",
+    "methode",
+    "budget-zero",
+    "verification"
+  ],
+  "skills": "./skills/",
+  "rules": "./rules/"
+}
